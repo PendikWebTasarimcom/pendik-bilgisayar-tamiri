@@ -1,0 +1,319 @@
+{
+  "homepage": {
+    "hero": {
+      "title": "Pendik Bilgisayar Tamiri",
+      "subtitle": "Pendik Bilgisayar Tamiri çözümlerimiz; arızalı cihazlara hızlı müdahale, profesyonel ve net bilgilendirme, dikkatli onarım ve günlük kullanımı aksatmayan güvenilir, hızlı servis desteği sunar.",
+      "whatsappText": "WhatsApp Destek",
+      "phoneText": "0 545 181 4040",
+      "cities": [
+        {
+          "name": "Pendik / İstanbul",
+          "enabled": true
+        },
+        {
+          "name": "",
+          "enabled": false
+        },
+        {
+          "name": "",
+          "enabled": false
+        },
+        {
+          "name": "",
+          "enabled": false
+        },
+        {
+          "name": "",
+          "enabled": false
+        }
+      ],
+      "cta": {
+        "primary": null,
+        "secondary": null
+      },
+      "trustBadges": [
+        {
+          "title": "Hızlı Servis",
+          "description": "Aynı gün dönüş planlaması",
+          "icon": "clock"
+        },
+        {
+          "title": "Net Fiyat",
+          "description": "Sürprizsiz, açık işlem bilgilendirmesi",
+          "icon": "briefcase"
+        },
+        {
+          "title": "Uzman Ekip",
+          "description": "Deneyimli teknisyenlerle dikkatli müdahale",
+          "icon": "users"
+        },
+        {
+          "title": "Veri Güveni",
+          "description": "Dosyalarınız için özenli koruma",
+          "icon": "monitor"
+        },
+        {
+          "title": "Kalıcı Çözüm",
+          "description": "Geçici değil, sağlam onarım",
+          "icon": "map-pin"
+        }
+      ]
+    },
+    "seoContent1": "<p>Pendik Bilgisayar Tamiri arayan kullanıcılar, cihazını güvenle teslim edeceği bir servis görmek ister. Arıza tespiti, parça kontrolü, ısınma analizi ve yazılım düzeni aynı süreçte değerlendirilir. Böylece yalnız görünen problem değil, performansı düşüren asıl neden de ortaya çıkar. Düzenli bilgilendirme, açık işlem planı ve dikkatli test aşaması, karar sürecini rahatlatır.</p>\n\n<p>Bazı arızalar aniden oluşmaz. Yavaşlama, fan sesi, ani kapanma ve şarj düzensizliği zamanla büyür. Pendik bölgesinde doğru servis seçimi, cihaz ömrünü uzatır ve masrafı sınırlar. Yerinde değerlendirme, temiz işçilik, kontrollü parça değişimi ve teslim öncesi deneme adımları; kullanıcıya güven veren düzenli bir teknik süreç oluşturur.</p>",
+    "services": {
+      "title": "Hizmetlerimiz",
+      "subtitle": "Pendik’te masaüstü ve dizüstü cihazlar için arıza tespiti, parça değişimi, bakım ve yazılım düzenleme çözümleri sunuyoruz.\n",
+      "description": "Her işlem, teslim öncesi test edilerek tamamlanır; hız, kararlılık ve kullanım güveni birlikte değerlendirilir.\n",
+      "keywords": [
+        "Server",
+        "Altyapı",
+        "Veri Depolama",
+        "Antivirüs",
+        "Veri Merkezi",
+        "Bilgi Güvenliği",
+        "Veri Yedekleme",
+        "Bilgisayar Tamiri",
+        "Web Tasarım",
+        "BT Destek",
+        "Bulut",
+        "Cloud",
+        "Felaket Yönetimi",
+        "Firewall",
+        "Güvenlik Duvarı",
+        "Kamera Sistemleri",
+        "HotSpot",
+        "IT Destek",
+        "Sunucu Kurulum",
+        "Kablolama",
+        "Web Yazılım",
+        "Kablosuz Ağ",
+        "Kurumsal Bakım Anlaşması",
+        "Kurumsal Mail",
+        "KVKK Danışmanlığı",
+        "Lisanslama",
+        "Network",
+        "Yazılım",
+        "Penetrasyon",
+        "Sanallaştırma",
+        "Server Yönetimi",
+        "Sunucu",
+        "Yapısal Kablolama",
+        "Veri Kurtarma",
+        "Veri Taşıma",
+        "VPN",
+        "Web Hosting",
+        "Yedekleme"
+      ]
+    },
+    "devices": {
+      "title": "Hangi Cihazlara Hizmet Veriyoruz?",
+      "subtitle": "",
+      "items": [
+        {
+          "name": "Laptop",
+          "description": "Tüm marka dizüstü bilgisayarlar.",
+          "icon": "laptop"
+        },
+        {
+          "name": "Masaüstü / PC",
+          "description": "Masaüstü bilgisayar sistemleri.",
+          "icon": "desktop"
+        },
+        {
+          "name": "All in One",
+          "description": "Hepsi bir arada bilgisayarlar.",
+          "icon": "all-in-one"
+        },
+        {
+          "name": "MacBook / iMac",
+          "description": "Apple bilgisayar ve dizüstüler.",
+          "icon": "apple"
+        },
+        {
+          "name": "Yazıcı",
+          "description": "Lazer ve mürekkepli yazıcılar.",
+          "icon": "printer"
+        },
+        {
+          "name": "Modem",
+          "description": "İnternet modem ve router cihazları.",
+          "icon": "modem"
+        },
+        {
+          "name": "Switch / Router",
+          "description": "Ağ anahtarlama ve yönlendirme.",
+          "icon": "switch"
+        },
+        {
+          "name": "NAS / Yedekleme",
+          "description": "Ağ depolama ve yedekleme.",
+          "icon": "nas"
+        },
+        {
+          "name": "Sunucu / Server",
+          "description": "Kurumsal sunucu sistemleri.",
+          "icon": "server"
+        },
+        {
+          "name": "Workstation",
+          "description": "Performanslı iş istasyonları.",
+          "icon": "workstation"
+        },
+        {
+          "name": "Monitör ve Çevre Birimleri",
+          "description": "Ekran, klavye, mouselar.",
+          "icon": "monitor"
+        },
+        {
+          "name": "Acil Destek",
+          "description": "Hızlı ve Profesyonel Destek.",
+          "icon": "zap"
+        }
+      ]
+    },
+    "process": {
+      "title": "Nasıl Çalışırız?",
+      "subtitle": "",
+      "description": "",
+      "steps": []
+    },
+    "features": {
+      "title": "Neden Biz?",
+      "subtitle": "",
+      "description": "",
+      "items": []
+    },
+    "technologies": {
+      "title": "Markalar",
+      "subtitle": "Farklı marka ve modellerde görülen donanım, yazılım ve performans sorunlarına uyumlu servis çözümleri geliştiriyoruz.\n",
+      "description": "Model fark etmeksizin, uygun işlem planı belirlenir; cihazın yapısına göre dikkatli müdahale uygulanır.\n"
+    },
+    "reviews": {
+      "title": "Müşteri Yorumları",
+      "subtitle": ""
+    },
+    "regions": {
+      "title": "Hizmet Bölgeleri",
+      "subtitle": "",
+      "description": ""
+    },
+    "faq": {
+      "title": "Sıkça Sorulan Sorular",
+      "subtitle": ""
+    },
+    "seoContent2": "<p>Bir bilgisayar arızası, yalnız cihazı değil günü de durdurur. İş akışı sekteye uğrar. Dersler yarım kalır. Pendik Bilgisayar Tamiri arayan kişiler, hızlı yanıt kadar doğru teşhis de bekler. Bu nedenle işlem süreci; kontrol, test, açıklama ve teslim adımlarına ayrılır. Böylece kullanıcı neyin değiştiğini, neden değiştiğini ve cihazın hangi durumda teslim edildiğini açık biçimde görür.</p><p>Bazı sorunlar görünenden derindir. Ekran açılır, fakat sistem zorlanır. Şarj olur, fakat pil hızla tükenir. Ağ bağlanır, fakat veri akışı kopar. Böyle anlarda yüzeysel müdahale yeterli olmaz. <strong>Pendik Bilgisayar Tamiri</strong> yaklaşımında amaç, görünen hatayı gidermekle sınırlı kalmaz; <em>asıl aksaklığı</em> bularak <u>kalıcı kullanım düzeni</u> kurmaktır.</p><h2>Pendik Bilgisayar Teknik Servis</h2><p>Pendik Bilgisayar Teknik Servis sürecinde ilk adım, cihaz davranışını doğru okumaktır. Fan sesi, geç açılma, donma ve bağlantı kopması ayrı ayrı incelenir. Ardından bileşen sağlığı kontrol edilir. Kullanıcıya anlaşılır bilgi sunulur. <strong>Net işlem sırası</strong> kurulduğunda, gereksiz değişim yapılmaz. Böylece zaman korunur, maliyet dengelenir ve cihaz günlük tempoya daha sağlam biçimde döner.</p><table class=\"border-collapse w-full\" style=\"min-width: 75px;\"><colgroup><col style=\"min-width: 25px;\"><col style=\"min-width: 25px;\"><col style=\"min-width: 25px;\"></colgroup><tbody><tr><th class=\"border border-gray-300 bg-gray-100 px-4 py-2 text-left font-semibold\" colspan=\"1\" rowspan=\"1\"><p>Kontrol Alanı</p></th><th class=\"border border-gray-300 bg-gray-100 px-4 py-2 text-left font-semibold\" colspan=\"1\" rowspan=\"1\"><p>İncelenen Nokta</p></th><th class=\"border border-gray-300 bg-gray-100 px-4 py-2 text-left font-semibold\" colspan=\"1\" rowspan=\"1\"><p>Amaç</p></th></tr><tr><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Donanım</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Disk, RAM, fan, batarya</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Arızayı ayırmak</p></td></tr><tr><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Yazılım</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Sistem yükü, sürücüler, açılış</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Yavaşlığı saptamak</p></td></tr><tr><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Test</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Isı, ses, kararlılık</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Teslim güveni sağlamak</p></td></tr></tbody></table><h2>Pendik Bilgisayar Firmaları</h2><p>Pendik Bilgisayar Firmaları arasında seçim yaparken yalnız fiyata bakmak yeterli değildir. Kullanıcı, işlem öncesi açıklama ister. Parça uyumu önemlidir. Teslim süresi belirleyicidir. Ayrıca verilerin korunması ciddi bir ölçüttür. <strong>Doğru servis tercihi</strong>, cihazı geçici biçimde çalıştıran değil; <em>istikrarlı performans</em> sağlayan, <u>takibi düzenli</u> ve iletişimi açık yapıyla anlaşılır.</p><ul><li><p>İşlem öncesi arıza nedeninin açık anlatılması gerekir.</p></li><li><p>Kullanılacak parçanın model uyumu doğrulanmalıdır.</p></li><li><p>Teslimden önce performans denemesi yapılmalıdır.</p></li><li><p>Veri güvenliği için kullanıcı bilgilendirilmelidir.</p></li></ul><h2>Pendik Bilgisayar Servisi</h2><p>Pendik Bilgisayar Servisi denildiğinde akla yalnız onarım gelmemelidir. Düzenli bakım da aynı ölçüde etkilidir. Tozlanan fanlar ısıyı yükseltir. Eskiyen termal yapı işlemciyi zorlar. Hatalı açılış öğeleri sistemi yavaşlatır. <strong>Dengeli servis yaklaşımı</strong>, arızayı giderirken <em>gelecek riskleri</em> de azaltır. Böylece cihaz yalnız açılan değil, daha sessiz ve daha kararlı çalışan bir düzene kavuşur.</p><ol><li><p>Ön inceleme yapılır.</p></li><li><p>Sorun kaynağı ayrıştırılır.</p></li><li><p>Uygun işlem planı hazırlanır.</p></li><li><p>Test tamamlanır.</p></li><li><p>Teslim bilgisi paylaşılır.</p></li></ol><h2>Pendik Bilgisayar Şirketi</h2><p>Pendik Bilgisayar Şirketi arayan kişiler, yerel destek avantajını önemser. Yakın konum, iletişimi hızlandırır. Cihaz durumu daha çabuk paylaşılır. Gerekli olduğunda ek kontrol yapılır. Yerel servis yapısı, kullanıcıyla temas kurmayı kolaylaştırır. <strong>Yakın takip imkânı</strong>, <em>belirsiz bekleyişi</em> azaltır ve <u>süreç şeffaflığını</u> artırır. Bu durum, teslim sonrası memnuniyet üzerinde doğrudan etkili bir fark oluşturur.</p><table class=\"border-collapse w-full\" style=\"min-width: 75px;\"><colgroup><col style=\"min-width: 25px;\"><col style=\"min-width: 25px;\"><col style=\"min-width: 25px;\"></colgroup><tbody><tr><th class=\"border border-gray-300 bg-gray-100 px-4 py-2 text-left font-semibold\" colspan=\"1\" rowspan=\"1\"><p>Beklenti</p></th><th class=\"border border-gray-300 bg-gray-100 px-4 py-2 text-left font-semibold\" colspan=\"1\" rowspan=\"1\"><p>Karşılık</p></th><th class=\"border border-gray-300 bg-gray-100 px-4 py-2 text-left font-semibold\" colspan=\"1\" rowspan=\"1\"><p>Kullanıcı Faydası</p></th></tr><tr><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Hızlı iletişim</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Yerel erişim</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Daha kısa bekleme</p></td></tr><tr><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Açık süreç</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Adım adım bilgilendirme</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Daha rahat karar</p></td></tr><tr><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Güvenli teslim</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Kontrollü test</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Daha az risk</p></td></tr></tbody></table><h2>Pendik Bilgisayar Tamir Servisi</h2><p>Pendik Bilgisayar Tamir Servisi kapsamında ekran kırığı, klavye arızası, menteşe sorunu, sıvı teması ve şarj girişi bozulmaları dikkatle ele alınır. Her problem aynı yöntemle çözülmez. Model yapısı belirleyicidir. Cihazın kullanım geçmişi de değerlendirilir. <strong>Ölçülü müdahale yöntemi</strong>, <em>gereksiz işlem yükünü</em> önler. Böylece kullanıcı, yalnız değişen parçayı değil, neden seçildiğini de açık biçimde öğrenir.</p><h2>Pendik Bilgisayar Şirketleri</h2><p>Pendik Bilgisayar Şirketleri arasında fark yaratan unsur, teknik beceri kadar düzenli iş akışıdır. Kayıt sistemi önemlidir. Parça takibi gerekir. Test sonucu notlanmalıdır. Kullanıcının sorusuna açık yanıt verilmelidir. <strong>Disiplinli servis düzeni</strong>, <em>karışıklığı azaltır</em> ve <u>güven hissini</u> artırır. Bu nedenle iyi bir servis noktası, yalnız tamir yapan değil, süreci baştan sona yöneten yapı olmalıdır.</p><ul><li><p>Kayıt altına alınan işlemler takip kolaylığı sağlar.</p></li><li><p>Parça durumu önceden açıklanırsa karar hızlanır.</p></li><li><p>Test notları teslim güvenini güçlendirir.</p></li></ul><h2>Pendik Bilgisayar Tamircisi</h2><p>Pendik Bilgisayar Tamircisi seçerken deneyim kadar dikkat de aranır. Bazı cihazlar hassastır. Kasa sökümü özen ister. İnce kablolar zarar görebilir. Vida düzeni korunmalıdır. Montaj dengesi önemlidir. <strong>Dikkatli teknik el</strong>, <em>küçük ayrıntıları</em> kaçırmaz ve <u>yeniden arıza</u> riskini düşürür. Kullanıcı açısından bu fark, cihazın daha stabil çalışması ve ikinci müdahale ihtiyacının azalması anlamına gelir.</p><h2>Pendik Bilgisayar Firması</h2><p>Pendik Bilgisayar Firması arayışında olan kişiler, tek noktada çözüm görmek ister. Donanım kontrolü ayrı, yazılım düzeni ayrı düşünülmemelidir. İkisi birlikte değerlendirilmelidir. Açılış süresi, ısı değerleri ve depolama sağlığı birlikte incelendiğinde daha net sonuç alınır. <strong>Birleşik servis bakışı</strong>, <em>dağınık müdahaleyi</em> önler. Böylece cihaz kullanım senaryosuna uygun, daha dengeli ve anlaşılır bir onarım planı oluşur.</p><table class=\"border-collapse w-full\" style=\"min-width: 75px;\"><colgroup><col style=\"min-width: 25px;\"><col style=\"min-width: 25px;\"><col style=\"min-width: 25px;\"></colgroup><tbody><tr><th class=\"border border-gray-300 bg-gray-100 px-4 py-2 text-left font-semibold\" colspan=\"1\" rowspan=\"1\"><p>İşlem Türü</p></th><th class=\"border border-gray-300 bg-gray-100 px-4 py-2 text-left font-semibold\" colspan=\"1\" rowspan=\"1\"><p>Örnek Sorun</p></th><th class=\"border border-gray-300 bg-gray-100 px-4 py-2 text-left font-semibold\" colspan=\"1\" rowspan=\"1\"><p>Beklenen Kazanım</p></th></tr><tr><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Bakım</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Aşırı ısınma</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Daha serin çalışma</p></td></tr><tr><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Yazılım düzeni</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Geç açılma</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Daha akıcı kullanım</p></td></tr><tr><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Parça değişimi</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Bozuk batarya</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Daha güvenli kullanım</p></td></tr></tbody></table><h2>Pendik Bilgisayar Teknik Destek</h2><p>Pendik Bilgisayar Teknik Destek yalnız arızada değil, karar anında da gerekir. Kullanıcı bazen değişim mi gerekir, bakım mı yeterlidir, bunu bilemez. Açık yönlendirme burada değer kazanır. Cihazın durumu dürüstçe anlatıldığında yanlış masraf oluşmaz. <strong>Doğru teknik destek</strong>, <em>karar karmaşasını</em> azaltır ve <u>kullanım ömrünü</u> koruyan daha sağlıklı bir yol haritası sunar.</p><ol><li><p>Arızanın etkisi belirlenir.</p></li><li><p>Risk seviyesi anlatılır.</p></li><li><p>Uygun çözüm karşılaştırılır.</p></li><li><p>Kullanıcı onayı alınır.</p></li></ol><p></p>",
+    "seo": {
+      "title": "Pendik Bilgisayar Tamiri ve Teknik Servis",
+      "description": "Pendik Bilgisayar Tamiri hizmetlerinde arıza tespiti, bakım, parça değişimi ve yazılım düzeniyle hızlı, güvenli ve net servis desteği sunuyoruz.",
+      "keywords": []
+    },
+    "cta": {
+      "title": "Pendik'te Tamir ve Profesyonel Hizmet İçin;",
+      "description": "Hemen Ücretsiz danışmanlık için şimdi iletişime geçin.",
+      "primaryButtonText": "Teklif Al!"
+    },
+    "pricing": {
+      "title": "",
+      "subtitle": "",
+      "description": ""
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "Hakkımızda",
+      "subtitle": "Pendik’te güven veren teknik çözüm anlayışımızı tanıyın.\n"
+    },
+    "content": {
+      "description": "Pendik Bilgisayar Tamiri olarak cihaz onarımını yalnız teknik işlem saymayız. Her kabul sürecinde dikkat, açıklık ve düzen esas alınır. Donanım kontrolünden teslim testine kadar her adım planlı yürütülür. Kullanıcının zamanını koruyan, cihazını güvenle toparlayan ve gereksiz işlemlerden kaçınan bir servis düzeni benimsiyoruz.\n",
+      "mission": "Arızayı doğru saptayıp güvenli çözüm sunmak.\n",
+      "vision": "Pendik’te ilk akla gelen teknik merkez olmak.\n",
+      "values": [
+        {
+          "title": "Açık İletişim",
+          "description": "Her işlem adımını anlaşılır ve düzenli biçimde paylaşırız.",
+          "icon": "lightbulb"
+        },
+        {
+          "title": "Teknik Dikkat",
+          "description": "Cihaza uygun müdahale planı kurar, riskleri azaltırız.",
+          "icon": "lightbulb"
+        },
+        {
+          "title": "Zaman Disiplini",
+          "description": "Teslim sürecini geciktirmeden kontrollü ilerletmeye özen gösteririz.",
+          "icon": "lightbulb"
+        },
+        {
+          "title": "Güvenli Süreç",
+          "description": "Veri, parça ve cihaz bütünlüğünü titizlikle koruruz.",
+          "icon": "lightbulb"
+        }
+      ],
+      "valuesSubtitle": "İşimizi ayakta tutan temel ilkelerimiz açık, net ve sağlamdır.\n"
+    },
+    "seo": {
+      "title": "Hakkımızda",
+      "description": "Pendik Bilgisayar Tamiri ekibinin çalışma anlayışını, teknik yaklaşımını ve güven odaklı servis düzenini Hakkımızda sayfamızda inceleyin.\n",
+      "keywords": []
+    }
+  },
+  "privacy": {
+    "hero": {
+      "title": "Gizlilik Politikası",
+      "subtitle": "Kişisel verilerin işlenmesi, saklanması ve korunmasına ilişkin esaslarımızı açık ve anlaşılır biçimde inceleyebilirsiniz.\n"
+    },
+    "content": "<p>Pendik Bilgisayar Tamiri, ziyaretçi ve müşteri bilgilerinin korunmasını ciddiyetle ele alır. Bu politika, hangi verilerin işlendiğini, neden toplandığını ve hangi koşullarda saklandığını açıklar.</p><h2>1. Toplanan Veriler</h2><p>Hizmet sürecinde aşağıdaki bilgiler işlenebilir:</p><ul><li><p>Ad ve soyad bilgisi</p></li><li><p>Telefon numarası</p></li><li><p>E-posta adresi</p></li><li><p>Cihaz modeli ve arıza kaydı</p></li><li><p>Talep, teklif ve iletişim içeriği</p></li><li><p>IP adresi ve tarayıcı verileri</p></li></ul><h2>2. Veri İşleme Amaçları</h2><p>Toplanan bilgiler belirli amaçlarla kullanılır.</p><ol><li><p>Talep ve servis kayıtlarını oluşturmak</p></li><li><p>Kullanıcıyla iletişim kurmak</p></li><li><p>Teknik inceleme sürecini yürütmek</p></li><li><p>Teklif, bilgilendirme ve teslim adımlarını yönetmek</p></li><li><p>Site güvenliğini sağlamak</p></li></ol><h2>3. Hukuki Dayanak</h2><p>Kişisel veriler; açık rıza, sözleşme gereği işlem ve meşru menfaat çerçevesinde değerlendirilebilir. İlgili mevzuata aykırı hiçbir kullanım kabul edilmez.</p><h2>4. Saklama Süreleri</h2><table class=\"border-collapse w-full\" style=\"min-width: 75px;\"><colgroup><col style=\"min-width: 25px;\"><col style=\"min-width: 25px;\"><col style=\"min-width: 25px;\"></colgroup><tbody><tr><th class=\"border border-gray-300 bg-gray-100 px-4 py-2 text-left font-semibold\" colspan=\"1\" rowspan=\"1\"><p>Veri Türü</p></th><th class=\"border border-gray-300 bg-gray-100 px-4 py-2 text-left font-semibold\" colspan=\"1\" rowspan=\"1\"><p>Saklama Nedeni</p></th><th class=\"border border-gray-300 bg-gray-100 px-4 py-2 text-left font-semibold\" colspan=\"1\" rowspan=\"1\"><p>Genel Süre</p></th></tr><tr><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>İletişim bilgileri</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Talep takibi</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Gerekli süre boyunca</p></td></tr><tr><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Cihaz kayıtları</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Servis geçmişi</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Yasal ve operasyonel ihtiyaç kadar</p></td></tr><tr><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Teknik loglar</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Güvenlik ve performans</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Sınırlı süreyle</p></td></tr></tbody></table><h2>5. Verilerin Korunması</h2><p><strong>Erişim sınırlandırması</strong>, düzenli kontrol ve teknik güvenlik tedbirleri uygulanır. <em>Yetkisiz kullanım</em> riski azaltılır. <u>Kayıt güvenliği</u> için güncel koruma yöntemleri tercih edilir.</p><h2>6. Üçüncü Taraf Paylaşımı</h2><p>Kişisel veriler, yasal zorunluluk bulunmadıkça rastgele üçüncü kişilerle paylaşılmaz. Operasyon için gerekli hizmet sağlayıcılarla sınırlı, ölçülü ve amaçla bağlı paylaşım yapılabilir.</p><h2>7. Kullanıcı Hakları</h2><p>İlgili kişi aşağıdaki haklara sahiptir:</p><ul><li><p>Veri işlenip işlenmediğini öğrenme</p></li><li><p>İşleme amacını sorgulama</p></li><li><p>Düzeltme talep etme</p></li><li><p>Silme veya yok etme isteme</p></li><li><p>İtiraz hakkını kullanma</p></li></ul><h2>8. İletişim</h2><p>Gizlilik uygulamalarına ilişkin başvurular, iletişim kanallarımız üzerinden yazılı olarak iletilebilir. Talepler makul süre içinde değerlendirilir.</p>",
+    "seo": {
+      "title": "Gizlilik Politikası",
+      "description": "Gizlilik Politikası sayfasında kişisel verilerin işlenmesi, saklanması ve korunmasına dair esasları inceleyin.",
+      "keywords": []
+    }
+  },
+  "cookies": {
+    "hero": {
+      "title": "Çerez Politikası",
+      "subtitle": "Sitemizde kullanılan çerezlerin amacı, türleri ve tercih seçenekleri bu metinde açık biçimde sunulmaktadır.\n"
+    },
+    "content": "<p>Bu politika, internet sitemizde kullanılan çerezlerin niteliğini ve ziyaretçi deneyimine etkisini açıklamak amacıyla hazırlanmıştır.</p><h2>1. Çerez Nedir?</h2><p>Çerezler, ziyaret sırasında tarayıcıya kaydedilen küçük veri dosyalarıdır. Site işleyişi, tercih hatırlama ve ölçümleme gibi işlevlerde kullanılır.</p><h2>2. Kullanılan Çerez Türleri</h2><table class=\"border-collapse w-full\" style=\"min-width: 75px;\"><colgroup><col style=\"min-width: 25px;\"><col style=\"min-width: 25px;\"><col style=\"min-width: 25px;\"></colgroup><tbody><tr><th class=\"border border-gray-300 bg-gray-100 px-4 py-2 text-left font-semibold\" colspan=\"1\" rowspan=\"1\"><p>Çerez Türü</p></th><th class=\"border border-gray-300 bg-gray-100 px-4 py-2 text-left font-semibold\" colspan=\"1\" rowspan=\"1\"><p>Amacı</p></th><th class=\"border border-gray-300 bg-gray-100 px-4 py-2 text-left font-semibold\" colspan=\"1\" rowspan=\"1\"><p>Zorunluluk Durumu</p></th></tr><tr><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Zorunlu</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Temel site işleyişi</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Gerekli</p></td></tr><tr><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Analitik</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Trafik ve kullanım ölçümü</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Tercihe bağlı</p></td></tr><tr><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Tercih</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Kullanıcı seçimlerini hatırlama</p></td><td class=\"border border-gray-300 px-4 py-2\" colspan=\"1\" rowspan=\"1\"><p>Tercihe bağlı</p></td></tr></tbody></table><h2>3. Çerezlerin Kullanım Amaçları</h2><ul><li><p>Site performansını izlemek</p></li><li><p>Sayfa deneyimini iyileştirmek</p></li><li><p>Tercihleri saklamak</p></li><li><p>Teknik hataları görmek</p></li></ul><h2>4. Çerez Yönetimi</h2><p>Ziyaretçiler, tarayıcı ayarları üzerinden çerezleri silebilir, engelleyebilir veya kısmen sınırlandırabilir. Fakat bazı ayarlar, site deneyimini etkileyebilir.</p><h2>5. Üçüncü Taraf Çerezleri</h2><p>Analitik ya da hizmet sağlayıcı araçları nedeniyle üçüncü taraf çerezleri kullanılabilir. Bu kullanım, ilgili sağlayıcının politikalarıyla da bağlantılıdır.</p><h2>6. Kullanıcı Tercihleri</h2><ol><li><p>Tarayıcı ayarlarını açın.</p></li><li><p>Gizlilik bölümünü inceleyin.</p></li><li><p>Çerez tercihlerini güncelleyin.</p></li><li><p>İsterseniz kayıtlı çerezleri temizleyin.</p></li></ol><h2>7. Güncellemeler</h2><p><strong>Çerez uygulamaları</strong> değiştiğinde politika metni yenilenebilir. <em>Yeni sürüm</em> sitede yayımlandığı anda <u>geçerli metin</u> olarak kabul edilir.</p>",
+    "seo": {
+      "title": "Çerez Politikası",
+      "description": "Çerez Politikası sayfasında kullanılan çerez türlerini, amaçlarını ve tercih yönetimi seçeneklerini inceleyin.",
+      "keywords": []
+    }
+  },
+  "sitemap": {
+    "hero": {
+      "title": "Site Haritası",
+      "subtitle": "Sitedeki ana sayfaları, hizmet alanlarını ve bilgi bölümlerini düzenli biçimde buradan inceleyebilirsiniz.\n"
+    },
+    "seo": {
+      "title": "Site Haritası",
+      "description": "Site haritası üzerinden ana sayfaları, hizmet bölümlerini ve bilgi alanlarını hızlı biçimde görüntüleyin.",
+      "keywords": []
+    }
+  },
+  "contact": {
+    "hero": {
+      "title": "İletişim",
+      "subtitle": "Sorularınız, servis talepleriniz ve teklif başvurularınız için bize hızlı ve düzenli biçimde ulaşabilirsiniz.\n"
+    },
+    "info": {
+      "description": "Bize ulaşmanın tüm yolları burada.\n"
+    },
+    "form": {
+      "description": "Talebinizi kısa bilgilerle hemen iletin.\n"
+    },
+    "maps": {
+      "iframe": ""
+    },
+    "seo": {
+      "title": "İletişim",
+      "description": "İletişim sayfası üzerinden servis talebi, bilgi alma ve teklif başvurusu için bize hızlıca ulaşın.",
+      "keywords": []
+    }
+  },
+  "footer": {
+    "title": "Pendik Bilgisayar Tamiri",
+    "description": "Pendik Bilgisayar Tamiri, masaüstü ve dizüstü cihazlarda arıza tespiti, bakım, parça değişimi ve yazılım düzeni sağlayan yerel teknik çözümler sunar. Açık bilgilendirme, dikkatli işçilik ve kontrollü teslim anlayışıyla kullanıcıların cihazlarını güvenle toparlayan bir servis düzeni oluşturur."
+  }
+}

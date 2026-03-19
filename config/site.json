@@ -1,0 +1,28 @@
+{
+  "site": {
+    "name": "Pendik Bilgisayar Tamiri",
+    "domain": "pendikbilgisayartamiri.com",
+    "district": "Pendik",
+    "city": "İstanbul"
+  },
+  "contact": {
+    "phone": "0545 181 4040",
+    "email": "info@pendikbilgisayartamiri.com",
+    "whatsapp": "https://wa.me/905451814040?text=Merhaba",
+    "address": "Esenyalı Mah. Edebali Cad. No:13/A 34903 Pendik / İstanbul"
+  },
+  "seo": {
+    "metaTitle": "Pendik Bilgisayar Tamiri ve Teknik Servis",
+    "metaDescription": "Pendik Bilgisayar Tamiri hizmetlerinde arıza tespiti, bakım, parça değişimi ve yazılım düzeniyle hızlı, güvenli ve net servis desteği sunuyoruz.",
+    "keywords": [
+      ""
+    ]
+  },
+  "analytics": {
+    "googleAnalytics": "",
+    "googleTagManager": ""
+  },
+  "searchConsole": {
+    "verificationCode": ""
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "hizmetlerimiz": {
+    "title": "Hizmetlerimiz",
+    "description": "Bilgisayar onarımı, bakım, parça değişimi ve yazılım düzeni gibi çözümlerimizi tek alanda inceleyebilirsiniz.\n",
+    "seo": {
+      "title": "Hizmetlerimiz",
+      "description": "Pendik Bilgisayar Tamiri hizmetler sayfasında bakım, onarım, parça değişimi ve yazılım düzeni çözümlerini tek alanda inceleyin.",
+      "keywords": []
+    }
+  },
+  "fiyatlarimiz": {
+    "seo": {
+      "title": "Web Tasarım Fiyatları - 2026",
+      "description": "Web tasarım fiyatlarını etkileyen proje kapsamı, sayfa yapısı, içerik derinliği ve teknik ihtiyaç kalemlerini açık biçimde değerlendirin.\n",
+      "keywords": []
+    },
+    "title": "Web Tasarım Fiyatlarımız",
+    "subtitle": "İhtiyaca göre şekillenen ücret yapısını netleştiren bilgilendirme alanı.",
+    "comparison": {
+      "title": "Paket Özellik Karşılaştırması",
+      "description": "Paketlerin Özelliklerini detaylı olarak karşılaştırın ve size en uygun olanı seçin."
+    }
+  },
+  "hizmet-bolgeleri": {
+    "title": "Hizmet Bölgelerimiz",
+    "subtitle": "Pendik merkezli servis kapsamımızı ve destek sunduğumuz çevre bölgeleri bu bölümde kolayca görebilirsiniz.\n",
+    "seo": {
+      "title": "Hizmet Bölgelerimiz",
+      "description": "Hizmet bölgeleri sayfasında destek sunduğumuz alanları ve yerel servis kapsamımızı kolayca görüntüleyin.",
+      "keywords": []
+    }
+  },
+  "teklif-al": {
+    "title": "Teklif Al",
+    "description": "Cihaz durumu ve talep detayınıza göre hazırlanan net servis değerlendirmesini hızlı biçimde talep edebilirsiniz.\n",
+    "seo": {
+      "title": "Fiyat Teklifi Al",
+      "description": "Teklif al sayfası üzerinden cihazınıza uygun servis değerlendirmesi ve net işlem bilgisi talep edin.",
+      "keywords": []
+    }
+  },
+  "fiyat-hesapla": {
+    "title": "Fiyat Hesaplama",
+    "description": "Proje kapsamına göre maliyet öngörüsü sunan pratik değerlendirme alanı.",
+    "seo": {
+      "title": "Web Tasarım Fiyat Hesaplama",
+      "description": "Web tasarım fiyat hesaplama alanında proje türü, içerik kapsamı ve teknik gereksinimlere göre yaklaşık maliyet öngörüsü oluşturun.\n",
+      "keywords": []
+    }
+  },
+  "gizlilik-politikasi": {
+    "title": "Gizlilik Politikası",
+    "subtitle": "Toplanan veriyi, saklama süresini ve paylaşım sınırlarını açık yazar; haklarınızı net biçimde belirtiriz."
+  },
+  "cerez-politikasi": {
+    "title": "Çerez Politikası",
+    "subtitle": "Çerez türlerini, amaçlarını ve tercih yönetimini anlaşılır anlatır; ölçüm araçlarını şeffaf şekilde listeleriz."
+  }
+}
